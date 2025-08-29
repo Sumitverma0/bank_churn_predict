@@ -1,0 +1,4 @@
+step 1. create a new virtual environment----> python -m venv env1
+step 2. Activate it----> .\env1\Scripts\activate
+step 3. install the requriments----> pip install streamlit numpy pandas scikit-learn
+step 4. streamlit run script.py 
